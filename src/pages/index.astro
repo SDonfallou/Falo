@@ -85,6 +85,9 @@ const contactEmail = 'hello@falo.agency';
 const formspreeEndpoint = import.meta.env.PUBLIC_FORMSPREE_ENDPOINT?.trim();
 const usingFormspree = Boolean(formspreeEndpoint);
 const contactFormAction = formspreeEndpoint || `mailto:${contactEmail}?subject=Free%20audit%20request`;
+const pageTitle = 'Falo | Digital Growth for Local Business';
+const pageDescription = 'Falo helps local businesses digitalise their marketing, bookings, customer journeys, and growth systems.';
+const pageUrl = 'https://falo-zeta.vercel.app/';
 ---
 
 <!doctype html>
@@ -92,11 +95,17 @@ const contactFormAction = formspreeEndpoint || `mailto:${contactEmail}?subject=F
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Falo | Digital Growth for Local Business</title>
-    <meta
-      name="description"
-      content="Falo helps local businesses digitalise their marketing, bookings, customer journeys, and growth systems."
-    />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={pageUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:site_name" content="Falo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
