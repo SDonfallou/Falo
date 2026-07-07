@@ -83,8 +83,9 @@ const plans = [
 
 const contactEmail = 'hello@falo.agency';
 const formspreeEndpoint = import.meta.env.PUBLIC_FORMSPREE_ENDPOINT?.trim();
-const usingFormspree = Boolean(formspreeEndpoint);
-const contactFormAction = formspreeEndpoint || `mailto:${contactEmail}?subject=Free%20audit%20request`;
+const defaultFormspreeEndpoint = 'https://formspree.io/f/xkoleblb';
+const contactFormAction = formspreeEndpoint || defaultFormspreeEndpoint;
+const usingFormspree = true;
 const pageTitle = 'Falo | Digital Growth for Local Business';
 const pageDescription = 'Falo helps local businesses digitalise their marketing, bookings, customer journeys, and growth systems.';
 const pageUrl = 'https://falo-zeta.vercel.app/';
